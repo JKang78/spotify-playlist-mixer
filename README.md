@@ -1,4 +1,4 @@
-# Playlist mixer
+# Spotify Playlist Mixer
 
 A React and TypeScript prototype for turning a prompt into a playlist. The client scores tracks against the prompt and listening preferences. A small Express server handles Spotify sign-in.
 
